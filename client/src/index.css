@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-base-950 text-slate-100 font-sans;
+  min-height: 100vh;
+  background: #0a0a0f;
+}
+
+.panel {
+  @apply bg-base-900 border border-base-700 rounded-lg;
+}
+
+.label {
+  @apply text-xs uppercase tracking-wide text-slate-300 mb-1.5 block;
+}
+
+.input {
+  @apply w-full rounded-md bg-base-800 border border-base-600 px-3 py-2.5 text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-accent-500;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-md bg-accent-500 px-4 py-2.5 text-base-950 font-semibold hover:bg-accent-400 disabled:opacity-60 disabled:cursor-not-allowed;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-md border border-accent-500/40 bg-accent-500/10 px-2.5 py-1 text-xs text-accent-400;
+}
